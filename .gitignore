@@ -1,0 +1,42 @@
+# === Java / Maven ===
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# === IDE ===
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Spring Boot ===
+*.pid
+
+# === Node / Frontend ===
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# === AWS ===
+aws/sample.mp4
+aws/upload-url.txt
+aws/video-id.txt
+aws/uploaded-video-id.txt
+aws/test-upload.py
+aws/setup-sqs.py
+aws/setup-sqs-policy.bat
+aws/sqs-attr.json
